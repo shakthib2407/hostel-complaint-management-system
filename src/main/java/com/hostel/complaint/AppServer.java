@@ -109,7 +109,7 @@ public class AppServer {
         System.out.printf("  Network IP Link:    http://127.0.0.1:%d/\n", PORT);
         System.out.println("  Database Status:    " + (mysqlConnected ? "CONNECTED TO MYSQL (hostelcomplaintdb)" : "DEMO SEED REPOSITORY ACTIVE"));
         System.out.println("--------------------------------------------------------------------------------");
-        System.out.println("  Student Login:      tharun@student.edu  / student123");
+        System.out.println("  Student Login:      aarav@student.edu   / student123");
         System.out.println("  Student 2:          priya@student.edu   / student123");
         System.out.println("  Admin Login:        admin@hostel.edu    / admin123");
         System.out.println("================================================================================");
@@ -127,7 +127,7 @@ public class AppServer {
                 "Chief Warden", "Main Admin Block");
         memoryUsers.add(admin);
 
-        Student s1 = new Student(2, "Tharun K.", "tharun@student.edu",
+        Student s1 = new Student(2, "Aarav Verma", "aarav@student.edu",
                 PasswordUtil.hashPassword("student123"), new Timestamp(System.currentTimeMillis()),
                 "STU202601", "304", "Block A", "+91 91234 56780");
         memoryUsers.add(s1);
@@ -458,7 +458,7 @@ public class AppServer {
 
             sb.append("<div class='form-group'>");
             sb.append("<label class='form-label' for='email'>Institutional Email</label>");
-            sb.append("<input type='email' id='email' name='email' class='form-control' placeholder='e.g. tharun@student.edu' value='").append(email).append("' required>");
+            sb.append("<input type='email' id='email' name='email' class='form-control' placeholder='e.g. aarav@student.edu' value='").append(email).append("' required>");
             sb.append("</div>");
 
             sb.append("<div class='form-group'>");

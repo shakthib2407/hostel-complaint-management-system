@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (fillStudentBtn && emailInput && passwordInput) {
         fillStudentBtn.addEventListener('click', function () {
-            emailInput.value = 'tharun@student.edu';
+            emailInput.value = 'aarav@student.edu';
             passwordInput.value = 'student123';
             if (studentRadio) studentRadio.checked = true;
         });

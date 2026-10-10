@@ -161,8 +161,8 @@ public class StandaloneTestRunner {
     private static void runOopModelTests() {
         System.out.println("\n=== 6. OBJECT-ORIENTED PROGRAMMING INHERITANCE & POLYMORPHISM TESTS ===");
         Student student = new Student();
-        student.setName("Tharun K.");
-        student.setEmail("tharun@student.edu");
+        student.setName("Aarav Verma");
+        student.setEmail("aarav@student.edu");
         student.setStudentId("STU202601");
         student.setRoomNumber("304");
         student.setHostelBlock("Block A");

@@ -141,7 +141,7 @@
             <div class="form-group">
                 <label class="form-label" for="email">Institutional Email</label>
                 <input type="email" id="email" name="email" class="form-control"
-                       placeholder="e.g. tharun@student.edu"
+                       placeholder="e.g. aarav@student.edu"
                        value="<%= request.getAttribute("enteredEmail") != null ? request.getAttribute("enteredEmail") : "" %>"
                        required autocomplete="email">
             </div>

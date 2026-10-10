@@ -150,7 +150,7 @@ db.password=root
 | Role | Name | Email | Password |
 |---|---|---|---|
 | **Administrator** | Chief Warden Dr. R. Raman | `admin@hostel.edu` | `admin123` |
-| **Student 1** | Tharun K. (Block A, Rm 304) | `tharun@student.edu` | `student123` |
+| **Student 1** | Aarav Verma (Block A, Rm 304) | `aarav@student.edu` | `student123` |
 | **Student 2** | Priya Sharma (Block B, Rm 215) | `priya@student.edu` | `student123` |
 
 *Passwords are stored as cryptographic PBKDF2-HMAC-SHA256 salted hashes. Never in plaintext.*
@@ -325,7 +325,7 @@ For a successful project evaluation review:
 2. **Demonstrate Automated Test Suite**: Run `run-tests.bat` to show all 34 unit, security, and ML tests passing.
 3. **Show ML Evaluation**: Run `run-eval-ml.bat` or navigate to `/admin/ml-evaluation` to present the empirical accuracy, precision, recall, F1, and Confusion Matrix.
 4. **Student Workflow**:
-   - Log in as `tharun@student.edu`.
+   - Log in as `aarav@student.edu`.
    - Register a complaint (e.g. *"Tube light in room 304 is flickering and switch sparked"*).
    - Show how the Naive Bayes model automatically predicts **Electrical** and displays confidence.
    - Show unique complaint code generation (`HMC-2026-XXXX`).
@@ -337,5 +337,5 @@ For a successful project evaluation review:
    - Review AI predicted category, validate it, set priority to **Urgent**, assign to **Electrical Maintenance**, and change status to **In Progress** with remarks.
    - Mark as **Resolved** with resolution notes.
 6. **Notification Verification**:
-   - Log back in as `tharun@student.edu`.
+   - Log back in as `aarav@student.edu`.
    - Inspect the in-app notification alert confirming the administrator's updates and remarks.

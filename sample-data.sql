@@ -36,12 +36,12 @@ INSERT INTO categories (name, default_department_id, description) VALUES
 -- 3. Users (Initial Administrator and Sample Students)
 -- Passwords:
 -- admin@hostel.edu   -> admin123
--- tharun@student.edu -> student123
+-- aarav@student.edu  -> student123
 -- priya@student.edu  -> student123
 -- ----------------------------------------------------------------------------
 INSERT INTO users (id, name, email, password_hash, role, student_id, room_number, hostel_block, phone_number) VALUES
 (1, 'Chief Warden Dr. R. Raman', 'admin@hostel.edu', '10000:QZMkZqWd6fYxpWqH/FuQbw==:rANKFEE46RO+r8MvtXIzSQzLJ1Y8BEkrjUUg1YM58SY=', 'ADMIN', NULL, 'Admin Office', 'Main Admin Block', '+91 98765 00001'),
-(2, 'Tharun K.', 'tharun@student.edu', '10000:DcFbrUzRrKvhK9LYUuLNDw==:tOJrljSV3AL8EqhCwHwafJ3myqGtfeCyj1xlqiVsMDc=', 'STUDENT', 'STU202601', '304', 'Block A', '+91 91234 56780'),
+(2, 'Aarav Verma', 'aarav@student.edu', '10000:DcFbrUzRrKvhK9LYUuLNDw==:tOJrljSV3AL8EqhCwHwafJ3myqGtfeCyj1xlqiVsMDc=', 'STUDENT', 'STU202601', '304', 'Block A', '+91 91234 56780'),
 (3, 'Priya Sharma', 'priya@student.edu', '10000:DcFbrUzRrKvhK9LYUuLNDw==:tOJrljSV3AL8EqhCwHwafJ3myqGtfeCyj1xlqiVsMDc=', 'STUDENT', 'STU202602', '215', 'Block B', '+91 91234 56781');
 
 -- ----------------------------------------------------------------------------
