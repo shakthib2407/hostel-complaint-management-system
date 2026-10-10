@@ -1,0 +1,161 @@
+category,text
+Electrical,Fan is not working in my room.
+Electrical,Tube light is damaged.
+Electrical,Power switch is not working.
+Electrical,There is an electrical power problem.
+Electrical,The ceiling fan is making a strange sound and spinning very slowly.
+Electrical,Tube light in room is flickering and turns off automatically.
+Electrical,Electric switch board has loose connection and sparked.
+Electrical,No power supply in room sockets for laptop charger.
+Electrical,Wall power outlet is burnt and smoking.
+Electrical,Study lamp plug is loose and electricity keeps tripping.
+Electrical,Exhaust fan in restroom has stopped working completely.
+Electrical,MCB trip switch fell down and whole room power is cut off.
+Electrical,Air cooler socket is not receiving current.
+Electrical,Extension board socket sparked when plugged in.
+Electrical,Corridor light bulb is fused and dark at night.
+Electrical,Voltage fluctuation is causing lights to dim and flicker.
+Electrical,Ceiling fan regulator knob is broken and stuck at high speed.
+Electrical,Electric water heater geyser is not turning on.
+Electrical,Geyser switch is heating up dangerously.
+Electrical,Bedside light switch is broken and exposed wires.
+Plumbing,Water is leaking from the bathroom tap.
+Plumbing,The washbasin pipe is blocked.
+Plumbing,There is no water supply.
+Plumbing,The bathroom drainage is clogged.
+Plumbing,Washbasin drain is overflowing water onto the bathroom floor.
+Plumbing,Toilet flush tank is running continuously and wasting water.
+Plumbing,No hot water coming from the bathroom geyser pipe.
+Plumbing,Severe water leakage under the wash basin pipe connector.
+Plumbing,Water tap handle is broken and water cannot be turned off.
+Plumbing,Drain pipe in shower area is blocked with residue and stagnant water.
+Plumbing,Water pressure in bathroom shower is extremely low.
+Plumbing,Foul smell coming from the floor drainage pipe.
+Plumbing,Bathroom pipeline has cracked and water is seeping into the wall.
+Plumbing,Overhead water tank has run dry and no water in taps.
+Plumbing,Toilet flush handle is loose and flush mechanism is broken.
+Plumbing,Bathroom sink tap is spraying water sideways from the nozzle.
+Plumbing,Drainage pipe is choked and dirty water is backing up.
+Plumbing,Drinking water cooler tap on 2nd floor is leaking heavily.
+Plumbing,No cold water supply in the washroom during afternoon.
+Plumbing,Sewer pipe leakage in ground floor bathroom.
+Cleaning,My room has not been cleaned.
+Cleaning,The corridor is dirty.
+Cleaning,The washroom needs cleaning.
+Cleaning,Garbage has not been removed.
+Cleaning,Corridor dustbins are overflowing with trash and smelling bad.
+Cleaning,Common washroom toilets are extremely dirty and need sanitizing.
+Cleaning,Hostel floor has not been swept or mopped for three days.
+Cleaning,Dust and debris piled up outside our room door.
+Cleaning,Spider webs and cobwebs in room corners and ceiling.
+Cleaning,Stairs and corridor are muddy and littered with plastic.
+Cleaning,Trash bin in the lobby has not been emptied since yesterday.
+Cleaning,Bathroom mirrors and tiles are stained and unhygienic.
+Cleaning,Room waste paper basket is full and sweepers did not visit.
+Cleaning,Dead leaves and garbage scattered across hostel entrance.
+Cleaning,Washroom smells terribly and needs urgent disinfectant floor wash.
+Cleaning,Pest and cockroach infestation noticed in corridor corners.
+Cleaning,Dirty water accumulated in the hostel balcony area.
+Cleaning,Mess dining area tables are greasy and uncleared.
+Cleaning,Common washroom sink is covered with grime and stains.
+Cleaning,Sanitary dustbin in ladies washroom needs immediate disposal.
+Internet,Wi-Fi is not working in my room.
+Internet,The internet connection is very slow.
+Internet,I cannot connect to the hostel Wi-Fi.
+Internet,The network connection keeps disconnecting.
+Internet,Wi-Fi authentication portal page is not loading at all.
+Internet,Hostel router is showing red light and no internet access.
+Internet,High ping and packet loss making it impossible to attend online lectures.
+Internet,LAN port on the wall is dead and does not detect ethernet cable.
+Internet,Hostel student Wi-Fi signal is zero bars in block A room.
+Internet,Internet keeps dropping every 5 minutes when browsing.
+Internet,Cannot access academic university website through hostel Wi-Fi.
+Internet,Wi-Fi login portal says invalid credentials despite correct password.
+Internet,Network speed is below 100 kbps which is unusable.
+Internet,Router on the 3rd floor corridor seems powered off.
+Internet,DHCP error unable to obtain IP address from hostel network.
+Internet,DNS server not responding error when trying to browse web.
+Internet,Wi-Fi signal keeps fluctuating between connected and disconnected.
+Internet,Hostel network bandwidth is choked and pages timeout.
+Internet,Access point in corridor keeps rebooting repeatedly.
+Internet,Unable to download project study materials due to slow connection.
+Food,The food quality is poor.
+Food,The hostel food is served cold.
+Food,There is a problem with the dining hall food.
+Food,The food is not properly cooked.
+Food,Dinner chapatis were too hard and uncooked in the middle.
+Food,Dal served during lunch was spoiled and tasted sour.
+Food,Rice served today was undercooked and sticky.
+Food,Found hair and insect in the hostel mess dinner plate.
+Food,Hostel breakfast idlis were stale and sambar was watery.
+Food,Mess drinking water filter dispenser is dirty and tasting metallic.
+Food,Food served in dining hall is lacking hygiene and cleanliness.
+Food,Vegetables used in dinner curry were stale and rotting.
+Food,Mess hall staff not wearing hairnets or hand gloves while serving.
+Food,Hostel food is extremely oily and caused stomach ache.
+Food,Curd served during afternoon meal was fermented and sour.
+Food,Breakfast timing was delayed and food ran out before everyone ate.
+Food,Dining tables are uncleared and attracting flies during meals.
+Food,Poor quality cooking oil being used in the mess kitchen.
+Food,Tea served in evening snacks is completely diluted and cold.
+Food,Mess menu is not being followed and nutritional quality is low.
+Room Maintenance,My room door is damaged.
+Room Maintenance,The cupboard is broken.
+Room Maintenance,The ceiling has cracks.
+Room Maintenance,The window needs repair.
+Room Maintenance,Door lock latch is stuck and cannot be locked from outside.
+Room Maintenance,Study table drawer is broken and slides off the rail.
+Room Maintenance,Window glass pane is cracked and vibrating with wind.
+Room Maintenance,Wardrobe door hinges are broken and falling off.
+Room Maintenance,Bed wooden plank has cracked and needs replacement.
+Room Maintenance,Door handle came off when opening room door.
+Room Maintenance,Ceiling plaster is peeling and falling onto the bed.
+Room Maintenance,Window latch is loose and window bangs during windy weather.
+Room Maintenance,Cupboard lock cylinder is jammed and key won't turn.
+Room Maintenance,Balcony door cannot be shut due to rusted hinges.
+Room Maintenance,Curtain rod fell off the wall bracket.
+Room Maintenance,Study chair wheel is broken and chair is unbalanced.
+Room Maintenance,Wall shelf has loosened and is tilting down.
+Room Maintenance,Room main door is expanding and scraping heavily against floor.
+Room Maintenance,Window mosquito mesh is torn and mosquitoes enter room.
+Room Maintenance,Book rack partition in study desk has snapped.
+Security,The hostel entrance lock is damaged.
+Security,The corridor security light is not working.
+Security,An unauthorized person entered the hostel.
+Security,The hostel gate needs attention.
+Security,Hostel main gate was left unlocked and unattended at midnight.
+Security,Unknown outsider wandering around second floor corridor.
+Security,CCTV camera outside hostel block is unplugged and turned off.
+Security,Night security guard was asleep and gate was open to strangers.
+Security,Emergency fire exit door is locked with chain and padlock.
+Security,Suspicious individual spotted trying room handles late night.
+Security,Hostel biometric turnstile gate scanner is malfunctioning.
+Security,No guard stationed at the hostel entrance during evening hours.
+Security,Perimeter wall fence wire is broken near back garden.
+Security,Corridor security lights are dead making the passage pitch dark.
+Security,Key to floor emergency staircase is missing from glass box.
+Security,Strangers entering hostel building without visitor log entry.
+Security,Unauthorized delivery persons allowed directly to student rooms.
+Security,Hostel gate latch is broken and bangs open in the night.
+Security,Security guard refused to check ID cards of visitors entering block.
+Security,The fire alarm buzzer in the corridor is constantly beeping.
+Other,I have a complaint that does not fit the available categories.
+Other,I need help with another hostel facility issue.
+Other,Common room television remote is missing and not working.
+Other,Gym treadmill in hostel recreation room is broken and unsafe.
+Other,Hostel washing machine in laundry room is not spinning clothes.
+Other,Newspaper and magazines are not being delivered to library reading room.
+Other,Laundry room coin token vending machine swallowed money without token.
+Other,Table tennis table in sports room has broken net and damaged board.
+Other,Requesting permission and administrative assistance for room shifting.
+Other,Need general hostel warden inquiry regarding vacation stay rules.
+Other,Water cooler in common corridor makes loud humming noise all night.
+Other,Ironing board in laundry area has burnt fabric and broken stand.
+Other,Hostel mail and package parcel counter is closed during declared hours.
+Other,Hostel recreation room air conditioning remote control is missing.
+Other,Drinking water dispenser filter indicator is red and filter needs replacement.
+Other,Hostel medical first aid kit box in warden room is empty without bandages.
+Other,Cycle parking shed roof sheet is broken and bikes get drenched.
+Other,Hostel bell chime speaker has stopped ringing for announcements.
+Other,Request to inspect hostel common room projector audio cable.
+Other,General hostel query regarding fee receipt and deposit clearance.

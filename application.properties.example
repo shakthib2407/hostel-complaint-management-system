@@ -1,0 +1,24 @@
+# ==============================================================================
+# SMART HOSTEL COMPLAINT MANAGEMENT SYSTEM
+# Database & Application Configuration
+# ==============================================================================
+
+# MySQL Database Configuration
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/hostelcomplaintdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&characterEncoding=UTF-8
+db.username=root
+db.password=root
+
+# Connection Pool Settings
+db.pool.minIdle=2
+db.pool.maxTotal=10
+db.pool.maxWaitMillis=5000
+
+# Machine Learning Configuration
+ml.dataset.path=/ml/training-data.csv
+ml.laplace.alpha=1.0
+
+# Application Metadata
+app.name=Smart Hostel Complaint Management System
+app.version=1.0.0
+app.admin.email=admin@hostel.edu
